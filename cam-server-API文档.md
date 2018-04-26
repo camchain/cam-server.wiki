@@ -54,8 +54,8 @@ JSON-RPC 服务器启动后，会监听 TCP 端口，默认端口如下。
 
 |   |主网（Main Net）|测试网（Test Net）|
 |-|-|-|
-| JSON-RPC HTTPS| 16331| 18331|
-|JSON-RPC HTTP | 16332|18332 |
+| JSON-RPC HTTPS| 18331| 16331|
+|JSON-RPC HTTP | 18332|16332 |
 
 ### 2访问示例（测试网）
 
